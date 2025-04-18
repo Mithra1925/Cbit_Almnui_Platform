@@ -1,12 +1,5 @@
-const mongoose=require("mongoose")
-mongoose.connect("mongodb://localhost:27017/SIH2")
-.then(()=>{
-    console.log("Details connected");
-})
-.catch(()=>{
-    console.log("failed to connected");
-})
-const db = mongoose.connection;
+const mongoose = require("./db");
+
 const userSchema = new mongoose.Schema({
     fullName: String,
     email: String,

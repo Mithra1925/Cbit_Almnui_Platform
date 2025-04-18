@@ -1,3 +1,5 @@
+require('./db');  // Import MongoDB connection setup
+
 const express = require("express")
 const app = express()
 const session = require('express-session');
